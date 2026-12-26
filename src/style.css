@@ -1,0 +1,262 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background:
+    radial-gradient(ellipse at 5% 50%, #edf8f8, transparent 45%),
+    radial-gradient(ellipse at 95% 40%, #f1edff, transparent 46%), #fafaff;
+  min-height: 100vh;
+  color: #242442;
+  font:
+    15px/1.7 system-ui,
+    "Hiragino Sans",
+    sans-serif;
+  overflow-wrap: anywhere;
+}
+header,
+aside,
+strong,
+.row,
+.or {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+header,
+.row {
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+header {
+  background: white;
+  padding: 15px max(4%, (100% - 1100px)/2);
+}
+strong {
+  font-size: 24px;
+  letter-spacing: -1px;
+}
+aside {
+  justify-content: center;
+  background: #e1f8ef;
+  color: #19674f;
+  padding: 11px 5%;
+  font-size: 13px;
+  font-weight: 600;
+}
+aside svg {
+  flex: none;
+}
+main {
+  width: min(960px, 92%);
+  margin: 36px auto 70px;
+}
+.home {
+  text-align: center;
+  max-width: 700px;
+  margin-top: clamp(24px, 5vh, 64px);
+}
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+.home h1 {
+  font-size: clamp(23px, 5vw, 42px);
+  letter-spacing: -0.04em;
+  margin: 6px auto;
+}
+em,
+b {
+  font-style: normal;
+  color: #6650db;
+  font-weight: 700;
+}
+p,
+small,
+.or,
+th {
+  color: #62647c;
+}
+small,
+.or {
+  font-size: 13px;
+}
+b {
+  font-size: 32px;
+}
+section {
+  background: white;
+  padding: 28px;
+  border-radius: 22px;
+  margin: 22px auto;
+  border: 1px solid #ebeaf5;
+  box-shadow: 0 10px 36px #35307c0a;
+}
+.home section {
+  max-width: 598px;
+  margin-top: 32px;
+  box-shadow: 0 14px 46px #39347610;
+}
+.drop {
+  background: #f8f7ff;
+  border: 2px dashed #b9aff8;
+  border-radius: 16px;
+  padding: 30px 10px;
+  color: #6b57df;
+}
+.active {
+  background: #e5e1ff;
+}
+.drop > *:not(button) {
+  pointer-events: none;
+}
+h2 {
+  font-size: 19px;
+  color: #282644;
+  margin-bottom: 16px;
+}
+.drop h2 {
+  margin: 9px auto 4px;
+}
+button,
+select {
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  border: 1px solid #dad5fa;
+  color: #604bd2;
+  background: white;
+  border-radius: 11px;
+  padding: 9px 16px;
+  max-width: 100%;
+}
+button:hover {
+  background: #efecff;
+}
+.primary,
+.sample {
+  display: block;
+  width: min(250px, 95%);
+  margin: auto;
+  padding: 12px;
+}
+.primary {
+  margin-top: 21px;
+  background: #6953df;
+  color: white;
+  border: none;
+  box-shadow: 0 4px 10px #6650db30;
+}
+.primary:hover {
+  background: #503bc4;
+}
+.or {
+  justify-content: center;
+  margin: 18px auto;
+}
+.or:before,
+.or:after {
+  content: "";
+  height: 1px;
+  width: 88px;
+  background: #e3e2ef;
+}
+[role="alert"] {
+  text-align: center;
+  color: #b12440;
+  margin: 15px;
+}
+label {
+  max-width: 100%;
+}
+.scroll {
+  overflow-x: auto;
+}
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 14px 0;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+td,
+th {
+  padding: 10px 5px;
+  border-bottom: 1px solid #efedf6;
+}
+td:first-child,
+th:first-child {
+  text-align: left;
+}
+td:not(:first-child),
+th {
+  white-space: nowrap;
+}
+.pairs {
+  min-width: 500px;
+}
+.heat {
+  min-width: 660px;
+  border-collapse: separate;
+  border-spacing: 3px;
+  table-layout: fixed;
+  font-size: 12px;
+}
+.heat td,
+.heat th {
+  text-align: center;
+  padding: 5px 0;
+  border: 0;
+  border-radius: 5px;
+}
+text {
+  text-anchor: middle;
+  fill: #494864;
+  font-size: 12px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+  gap: 10px 24px;
+}
+.grid .row {
+  background: #f7f6fe;
+  border-radius: 9px;
+  padding: 8px 12px;
+  margin: 3px 0;
+}
+section p {
+  font-size: 14px;
+  margin: 12px auto;
+}
+@media (max-width: 600px) {
+  header button,
+  body {
+    font-size: 13px;
+  }
+  strong {
+    font-size: 20px;
+    gap: 5px;
+  }
+  header button {
+    padding: 7px;
+  }
+  section {
+    padding: 16px;
+  }
+  .drop h2 {
+    font-size: 16px;
+  }
+  .home p {
+    padding: 0 10px;
+  }
+  .home section {
+    margin-top: 20px;
+  }
+  aside,
+  small {
+    font-size: 12px;
+  }
+}
